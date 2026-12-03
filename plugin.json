@@ -1,0 +1,21 @@
+{
+  "name": "usage-monitor",
+  "displayName": "Usage Monitor",
+  "description": "Interactive MCP App dashboard to monitor Antigravity context window occupancy, token usage (input, cache read, output), 5-hour & 7-day rolling quota windows, Google AI Ultra ($200/mo) subscription budget, and estimated costs.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Ashside",
+    "url": "https://github.com/Ashside"
+  },
+  "homepage": "https://github.com/Ashside/antigravity-usage-monitor",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Ashside/antigravity-usage-monitor.git"
+  },
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "打开 Usage Monitor 仪表盘查看当前上下文和额度消耗",
+    "分析当前对话的上下文窗口占用和导致暴涨的步骤",
+    "统计我最近 5 小时和近 7 天的各模型 Token 消耗"
+  ]
+}
